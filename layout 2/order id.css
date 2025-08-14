@@ -1,0 +1,385 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  background: white;
+}
+
+.navbar nav {
+  margin-right: 20px;
+}
+
+.logo {
+  font-size: 22px;
+  color: #0f0f0e;
+  margin-right: 230px;
+}
+
+.active {
+  color: #ce8c63;
+}
+
+nav a {
+  margin: 10px 15px;
+  text-decoration: none;
+  color: #555;
+  font-size: 20px;
+}
+
+.search-bar input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: #ce8c63;
+  font-size: 20px;
+  color: #cb6a29;
+}
+
+.search-bar {
+  margin-right: 10px;
+}
+
+.icons3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+  color: #393636;
+  margin-right: 20px;
+}
+
+.icons3 a {
+  color: #222;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #d69979;
+  width: 190px;
+  height: 160px;
+  padding: 10px;
+  font-size: 20px;
+  z-index: 1;
+  margin-left: -150px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 8px 0;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a:hover {
+  text-decoration: none;
+}
+
+.hero img {
+  width: 100%;
+  height: 500px;
+  display: block;
+  margin-bottom: 90px;
+  border-radius: 25px;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  margin-bottom: 90px;
+
+}
+
+.left {
+  flex: 1;
+}
+
+.up {
+  flex: 1;
+  border: 1px solid #000;
+  border-radius: 15px;
+  padding: 20px;
+  width: 600px;
+  height: 300px;
+
+}
+
+.order-id {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.seller {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.status-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.status-step .circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #4caf50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.status-step .circle.checked {
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 0;
+}
+
+.status-line {
+  height: 80px;
+  border-left: 4px solid #4caf50;
+  margin-left: 9px;
+  margin-top: -24px;
+  margin-bottom: -24px;
+}
+
+.status-line.inactive {
+  border-color: #ddd;
+}
+
+
+
+.right h3 {
+  font-weight: 700;
+  margin-bottom: 40px;
+  font-size: 27px;
+}
+
+.product-list {
+  display: flex;
+  font-size: 22px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding-right: 40px;
+}
+
+.product-list1 {
+  display: flex;
+  font-size: 22px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  margin-top: 50px;
+  padding-right: 40px;
+
+}
+
+.product-list strong {
+  font-weight: 700;
+}
+
+.total-section {
+  background: #d28f6d;
+  border-radius: 20px;
+  border: 1px solid #000;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 27px;
+  margin-top: 10px;
+}
+
+.payment-method {
+  margin-top: 50px;
+  font-size: 24px;
+  display: flex;
+  margin-left: 200px;
+  align-items: center;
+  gap: 10px;
+}
+
+.payment-method input {
+  accent-color: #4caf50;
+}
+
+footer {
+  background-color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0;
+}
+
+.footer-logo {
+  flex: 1 1 200px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 59px;
+  vertical-align: middle;
+}
+
+.footer-logo h3 {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: "CopperplateGothic";
+}
+
+.footer-logo p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-left: 60px;
+  margin-top: -20px;
+}
+
+.footer-column {
+  flex: 1 1 50px;
+}
+
+.footer-column h4 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  padding: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  margin-left: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #888;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #000;
+}
+
+.social-icons {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.download-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.download-text {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #000;
+  margin-right: 30px;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 20px;
+  height: 80px;
+}
+
+.but1 {
+  width: 280px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  color: #2c2b2b;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.but2 {
+  width: 280px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  color: #2c2b2b;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+
+.store-buttons a img {
+  height: 50px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.store-buttons a img:hover {
+  transform: scale(1.05);
+  border-color: #000;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .card img {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .header {
+    text-align: center;
+    align-items: center;
+  }
+}

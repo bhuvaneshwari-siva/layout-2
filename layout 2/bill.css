@@ -1,0 +1,442 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  background: white;
+}
+
+.navbar nav {
+  margin-right: 20px;
+}
+
+.active {
+  color: #ce8c63;
+}
+
+.logo {
+  font-size: 22px;
+  color: #0f0f0e;
+  margin-right: 230px;
+}
+
+nav a {
+  margin: 10px 15px;
+  text-decoration: none;
+  color: #555;
+  font-size: 20px;
+}
+
+.search-bar input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: #ce8c63;
+  font-size: 20px;
+  color: #cb6a29;
+}
+
+.search-bar {
+  margin-right: 10px;
+}
+
+.icons3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+  color: #393636;
+  margin-right: 20px;
+}
+
+.icons3 a {
+  color: #222;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #d69979;
+  width: 190px;
+  height: 160px;
+  padding: 10px;
+  font-size: 20px;
+  z-index: 1;
+  margin-left: -150px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 8px 0;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a:hover {
+  text-decoration: none;
+}
+
+.checkout-container {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+.billing-section {
+  flex: 1;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 25px;
+  border: 1px solid #060606;
+  margin-right: 60px;
+  margin-left: 50px;
+}
+
+.order-summary {
+  flex: 1;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 25px;
+  border: 1px solid #070707;
+  margin-right: 20px;
+}
+
+.billing-section h2 {
+  margin-bottom: 2rem;
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.order-summary h2 {
+  margin-bottom: 2rem;
+  font-size: 34px;
+  font-weight: 500;
+  color: #000;
+}
+
+.billing-section label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #0f0f0f;
+  font-size: 23px;
+}
+
+.billing-section input[type="text"] {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  background-color: #d2996f;
+  color: #000;
+  font-size: 1.6rem;
+}
+
+.order-item {
+  display: flex;
+  margin-top: 50px;
+  padding: 0.75rem 0;
+  gap: 10px;
+}
+
+.label {
+  margin-top: -50px;
+  font-size: 18px;
+  margin-right: -10px;
+}
+
+.label1 {
+  margin-top: -50px;
+  font-size: 18px;
+  margin-right: -50px;
+}
+
+.amount {
+  margin-left: -60px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.amount1 {
+  margin-right: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.line {
+  display: flex;
+  text-align: left;
+
+}
+
+.line1 {
+  display: flex;
+  text-align: left;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  background-color: #d2996f;
+  color: #000;
+  padding: 1rem;
+  border: 1px solid #070707;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1.7rem;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.payment-methods {
+  margin-top: 1.5rem;
+  border: 1px solid #0b0b0b;
+  border-radius: 0.7rem;
+  padding: 1rem;
+  margin-right: 20px;
+}
+
+.payment-methods legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+.payment-methods label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.payment-methods input[type="radio"] {
+  margin-right: 0.75rem;
+}
+
+.place-order {
+  background-color: #d2996f;
+  color: #000;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 35px;
+  font-size: 24px;
+  cursor: pointer;
+  display: block;
+  margin: 50px auto;
+  margin-top: 50px;
+}
+
+.dropdowns-content {
+  display: none;
+  position: absolute;
+  background-color: #d2996f;
+  width: 250px;
+  height: 150px;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: 600;
+  z-index: 1;
+  margin-left: 550px;
+  border-radius: 15px;
+  margin-top: -550px;
+}
+
+.dropdowns-content a {
+  color: black;
+  padding: 8px 0;
+  margin-top: -10px;
+  margin-left: 20px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdowns:focus-within .dropdowns-content {
+  display: block;
+}
+
+.status-step {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: white;
+  margin-left: 70px;
+  margin-top: 20px;
+}
+
+.circle.checked {
+  color: #4caf50;
+  font-weight: bold;
+  margin-left: 10px;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0;
+}
+
+.footer-logo {
+  flex: 1 1 200px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 59px;
+  vertical-align: middle;
+}
+
+.footer-logo h3 {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: "CopperplateGothic";
+}
+
+.footer-logo p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-left: 60px;
+  margin-top: -20px;
+}
+
+.footer-column {
+  flex: 1 1 50px;
+}
+
+.footer-column h4 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  padding: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  margin-left: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #888;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #000;
+}
+
+.social-icons {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.download-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.download-text {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #000;
+  margin-right: 30px;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 20px;
+  height: 80px;
+}
+
+.but1 {
+  width: 280px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  color: #2c2b2b;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.but2 {
+  width: 280px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  color: #2c2b2b;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+
+.store-buttons a img {
+  height: 50px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.store-buttons a img:hover {
+  transform: scale(1.05);
+  border-color: #000;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .card img {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .header {
+    text-align: center;
+    align-items: center;
+  }
+}
